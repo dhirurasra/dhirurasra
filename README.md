@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Dhirendra Bahadur Singh, senior PHP developer. 12+ years building, upgrading and connecting websites.">
+<img src="assets/banner.svg" width="100%" alt="Dhirendra Bahadur Singh, senior PHP developer. 15+ years building, upgrading and connecting websites.">
 
 I'm a senior PHP developer in Noida, India, working remotely with a UK company. I build new platforms, upgrade old PHP and Joomla sites, and connect them to payments and APIs. I've also led developers, reviewed code and mentored teams.
 
@@ -26,7 +26,9 @@ My role on these was mostly developer. Each card opens the live site.
 | **Databases** | MySQL, MongoDB, SQLite |
 | **Payments** | Stripe, PayPal, CCBill |
 | **Front end** | JavaScript, jQuery, HTML, CSS, Bootstrap |
-| **Cloud and AI** | AWS hosting, Amazon SES, Amazon SNS, Linux, OpenAI API, Claude |
+| **Cloud and DevOps** | AWS hosting, Amazon SES, Amazon SNS, Docker, CI/CD with Jenkins, Linux |
+| **AI** | OpenAI API, Claude |
+| **Projects by platform** | Joomla 100+, WordPress 50, Django 20, Laravel 15, Symfony 5 |
 
 ## Experience
 
