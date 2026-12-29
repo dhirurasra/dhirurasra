@@ -9,12 +9,12 @@ I'm a senior PHP developer in Noida, India, working remotely with a UK company. 
 My role on these was mostly developer. Each card opens the live site.
 
 <p align="center">
-  <a href="https://givebrite.com/"><img src="assets/givebrite.svg" width="49%" alt="GiveBrite, Laravel. Online fundraising for charities and individuals, with several payment gateways."></a>
+  <a href="https://givebrite.com/"><img src="assets/givebrite.svg" width="49%" alt="GiveBrite, Laravel, AWS. Online fundraising for charities and individuals, with several payment gateways."></a>
   <a href="https://www.isic.org/"><img src="assets/isic.svg" width="49%" alt="ISIC, Symfony. International Student Identity Card site, with student status verification."></a>
   <a href="https://www.bigfrog.com/"><img src="assets/bigfrog.svg" width="49%" alt="Big Frog, WordPress. Multisite network for a US franchise, with a tool that copies pages to each site."></a>
-  <a href="https://friendmatch.com/"><img src="assets/friendmatch.svg" width="49%" alt="FriendMatch, Laravel. Friendship network with member search, messaging and paid plans."></a>
+  <a href="https://friendmatch.com/"><img src="assets/friendmatch.svg" width="49%" alt="FriendMatch, Laravel, AWS. Friendship network with member search, messaging and paid plans."></a>
   <a href="https://thestateroompresents.com/"><img src="assets/stateroom.svg" width="49%" alt="The State Room Presents, Joomla. Live music site for several venues, with show calendar and ticket links."></a>
-  <a href="https://hitfame.com/"><img src="assets/hitfame.svg" width="49%" alt="HitFame, Laravel. Network for the entertainment industry, with casting calls and an AI career tool."></a>
+  <a href="https://hitfame.com/"><img src="assets/hitfame.svg" width="49%" alt="HitFame, Laravel, AWS. Network for the entertainment industry, with casting calls and an AI career tool."></a>
 </p>
 
 ## Toolkit
@@ -26,7 +26,7 @@ My role on these was mostly developer. Each card opens the live site.
 | **Databases** | MySQL, MongoDB, SQLite |
 | **Payments** | Stripe, PayPal, CCBill |
 | **Front end** | JavaScript, jQuery, HTML, CSS, Bootstrap |
-| **Cloud and AI** | AWS services, Linux, OpenAI API, Claude |
+| **Cloud and AI** | AWS hosting, Amazon SES, Amazon SNS, Linux, OpenAI API, Claude |
 
 ## Experience
 
